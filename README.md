@@ -32,6 +32,12 @@ If a day is too dense, take two days. Do not skip the deliverable just to preser
 4. Use [PROJECTS.md](PROJECTS.md) for acceptance criteria; a project is not done because the notebook runs.
 5. Import [notion/NOTION_DATABASE.csv](notion/NOTION_DATABASE.csv) into Notion, then use [notion/NOTION_HOME.md](notion/NOTION_HOME.md) as the dashboard page.
 
+## Where exactly do I study each day?
+
+Every page inside [`days/`](days/) is an execution sheet, not just a topic label. It includes the day's focused concept, a primary free course or playlist, a direct backup explanation, slides/documentation, a practice link, the build task, a Definition of Done and the 3-hour schedule. Start with [Day 1](days/day-001/README.md), then open the numbered page for the current day.
+
+The complete phase-by-phase source map is in [PHASE_MATERIALS.md](resources/PHASE_MATERIALS.md). Use the primary source first. If the explanation does not suit you, switch to the backup in that same daily page; do not waste time watching two complete courses.
+
 ## The seven projects
 
 | Project | Days | What it proves |

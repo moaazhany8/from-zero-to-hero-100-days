@@ -1,6 +1,6 @@
 # 100-Day Roadmap (3 hours/day)
 
-**Definition:** one day = one focused concept + one concrete deliverable. The source links live in [resources/FREE_RESOURCES.md](resources/FREE_RESOURCES.md). Prefer the Arabic option when listed; use English when it is clearer or more complete.
+**Definition:** one day = one focused concept + one concrete deliverable. Use the matching [daily execution page](days/day-001/README.md), which contains the exact primary source, a backup explanation, slides/documentation, practice link, build instructions and Definition of Done. The phase-wide source map is in [resources/PHASE_MATERIALS.md](resources/PHASE_MATERIALS.md). Prefer the Arabic option when it is clear; use English when it is stronger or more complete.
 
 ## Phase 1 — Foundations — Days 1–10
 
@@ -513,4 +513,3 @@
 - **Learn:** deploy, document, demo and reflect.
 - **Build:** Project 6 live or reproducible with screenshots.
 - **Done when:** code is committed, notes are written, and the deliverable is linked in your daily log.
-
