@@ -34,7 +34,7 @@ Use **one primary course**, then the short Arabic option or the slides/docs for 
 - **Primary course:** [PyTorch official beginner tutorials](https://pytorch.org/tutorials/beginner/basics/intro.html), then the transfer-learning tutorial.
 - **Visual video series:** [Andrej Karpathy Neural Networks: Zero to Hero](https://github.com/karpathy/nn-zero-to-hero). Use the first lectures for backprop and the later GPT lecture only when the roadmap reaches Transformers.
 - **Arabic option:** [Dr Mahmoud Eid YouTube](https://www.youtube.com/@MahmoudAbdellahi) for mathematical AI explanations.
-- **Vision slides/lectures:** [Stanford CS231n notes](https://cs231n.github.io/) and [CS231n YouTube](https://www.youtube.com/@StanfordUniversity).
+- **Vision slides/lectures:** [Stanford CS231n notes](https://cs231n.github.io/) and [Stanford Online YouTube](https://www.youtube.com/@StanfordOnline).
 - **Practice:** [PyTorch transfer learning tutorial](https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html) and [torchvision models](https://pytorch.org/vision/stable/models.html).
 - **Detection docs:** [Ultralytics YOLO docs](https://docs.ultralytics.com/).
 

@@ -13,10 +13,9 @@
 
 ## المادة الأساسية — عربي
 
-شاهد **أول 6 فيديوهات فقط** من قائمة Elzero، لا تفتح القائمة كلها:
+شاهد **أول 6 فيديوهات فقط** من قائمة Elzero، لا تفتح القائمة كلها. شرح المتغيرات موجود ضمن هذه البداية، فلا تحتاج صفحة خارجية إضافية اليوم:
 
 - [Mastering Python — Elzero Web School](https://www.youtube.com/playlist?list=PLDoPjvoNmBAyE_gei5d18qkfIe-Z8mocs)
-- [ملخص المتغيرات المكتوب](https://elzero.org/python-variables-part-one/)
 
 الهدف هو فهم المقدمة، تشغيل Python، المتغيرات والأنواع والعمليات الأساسية. لا تحتاج إنهاء Playlist كاملة اليوم.
 
